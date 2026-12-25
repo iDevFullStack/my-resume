@@ -12,6 +12,9 @@
     }
   ],
   "alias": [
-    "my-resume-itzdev.vercel.app"
+    "my-resume-itzdev.vercel.app",
+    "my-resume-git-main-itzdev.vercel.app",
+    "shyam-itzdev.vercel.app",
+    "shyam-git-main-itzdev.vercel.app"
   ]
 }
