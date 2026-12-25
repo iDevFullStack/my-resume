@@ -5,6 +5,13 @@
   "buildCommand": "",
   "outputDirectory": "public",
   "redirects": [
-    { "source": "/(.*)", "destination": "https://imshyam.in/", "permanent": true }
+    {
+      "source": "/(.*)",
+      "destination": "https://imshyam.in/",
+      "permanent": true
+    }
+  ],
+  "alias": [
+    "my-resume-itzdev.vercel.app"
   ]
 }
