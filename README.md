@@ -1,13 +1,3 @@
-# Run Project
-### 1. Clone the project
+# This site moved
 
-### 2. Run the project
-```shell
-npm i
-npm start
-```
-
-### 3. Build
-```shell
-npm run build
-```
+The new one is at https://imshyam.in
